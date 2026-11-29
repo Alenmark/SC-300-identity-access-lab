@@ -107,9 +107,18 @@ The review remained in the **Not started** state during this lab. Consequently, 
 
 ## 8. Evidence
 
-The following screenshot provides evidence of the created access review and its configuration overview.
+### Access review configuration
 
-- `LAB-016-01-access-review-overview.png`
+- [Review type and application selection](../screenshots/LAB-016-access-reviews/LAB-016-01-review-type-and-application.png)
+- [Reviewer selection and schedule](../screenshots/LAB-016-access-reviews/LAB-016-02-reviewers-and-schedule.png)
+- [Review settings](../screenshots/LAB-016-access-reviews/LAB-016-03-review-settings.png)
+- [Review configuration summary](../screenshots/LAB-016-access-reviews/LAB-016-04-review-configuration-summary.png)
+- [Review name and description](../screenshots/LAB-016-access-reviews/LAB-016-05-review-name-and-description.png)
+
+### Access review creation
+
+- [Created review in Access Reviews list](../screenshots/LAB-016-access-reviews/LAB-016-06-created-review-list.png)
+- [Access review overview](../screenshots/LAB-016-access-reviews/LAB-016-07-access-review-overview.png)
 
 ## 9. Key Learning Points
 
