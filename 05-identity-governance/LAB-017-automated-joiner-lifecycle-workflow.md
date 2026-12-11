@@ -1,4 +1,5 @@
 LAB-017 — Automated Joiner Lifecycle Workflow with Microsoft Entra ID Governance
+
 Overview
 This lab demonstrates an automated employee onboarding (Joiner) process using Microsoft Entra ID Governance Lifecycle Workflows. The scenario uses the fictional organisation Alenmac Consulting and a test employee, Alex Morgan.
 
@@ -56,6 +57,7 @@ Troubleshooting observations
 The initial test executions exposed missing user attributes required by the onboarding email scenario. The workflow reported manager information errors, and the email task did not complete. The manager reference and relevant email attributes were reviewed and populated. The employee's mail attribute was then set to the address of Alex's provisioned mailbox. After correcting the attributes and reprocessing, both tasks completed and the welcome email was received.
 
 This demonstrated the importance of maintaining accurate identity attributes before lifecycle automation runs. A task showing as completed should still be validated against the intended outcome—in this case, by checking the recipient mailbox.
+
 Evidence
 Screenshots are stored in [screenshots/LAB-017-automated-joiner-lifecycle-workflow/](../screenshots/LAB-017-automated-joiner-lifecycle-workflow/).
 1. [Built-in onboarding template](../screenshots/LAB-017-automated-joiner-lifecycle-workflow/LAB-017-01-workflow-template.png)
@@ -68,6 +70,7 @@ Screenshots are stored in [screenshots/LAB-017-automated-joiner-lifecycle-workfl
 8. [Employee mail attribute](../screenshots/LAB-017-automated-joiner-lifecycle-workflow/LAB-017-08-employee-mail-attribute.png)
 9. [Successful workflow task results](../screenshots/LAB-017-automated-joiner-lifecycle-workflow/LAB-017-09-successful-workflow-task-results.png)
 10. [Welcome email received in Outlook](../screenshots/LAB-017-automated-joiner-lifecycle-workflow/LAB-017-10-welcome-email-delivered.png)
+
 Scope and limitations
 - This lab demonstrates the Joiner/onboarding stage only. Automated Mover and Leaver workflows have not been configured in LAB-017.
 - The on-demand execution was used to test the tasks. It bypasses the scheduled trigger and does not by itself prove that a future hire-date event will automatically start the workflow in production.
