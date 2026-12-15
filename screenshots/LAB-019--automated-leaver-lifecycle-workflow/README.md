@@ -1,0 +1,1 @@
+Added automated leaver screenshot 
