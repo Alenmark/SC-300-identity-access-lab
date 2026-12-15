@@ -228,27 +228,81 @@ The screenshots for this lab are stored in:
 
 Each screenshot is linked below using a relative path.
 
-| # | Evidence | Screenshot |
-|---:|---|---|
-| 01 | Offboarding template gallery | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-01-offboarding-template-gallery.png) |
-| 02 | Workflow basics | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-02-workflow-basics.png) |
-| 03 | Time-based trigger configuration | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-03-time-based-trigger-configuration.png) |
-| 04 | Member-user scope rule | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-04-member-scope-rule.png) |
-| 05 | Offboarding task configuration | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-05-review-offboarding-tasks.png) |
-| 06 | Task list review | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-06-task-list-review.png) |
-| 07 | Review and create workflow | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-07-review-and-create.png) |
-| 08 | Old and replacement workflows listed during cleanup | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-08-old-and-replacement-workflows-listed.png) |
-| 09 | Previous workflow deleted and replacement enabled | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-09-old-workflow-deleted-new-workflow-enabled.png) |
-| 10 | Alex Morgan in Finance group before offboarding | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-10-finance-group-before-offboarding.png) |
-| 11 | Alex selected for on-demand execution | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-11-select-alex-for-on-demand-run.png) |
-| 12 | On-demand user selection confirmation | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-12-on-demand-run-user-selection.png) |
-| 13 | On-demand workflow tasks | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-13-on-demand-workflow-tasks.png) |
-| 14 | Workflow history success summary | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-14-workflow-history-success-summary.png) |
-| 15 | Individual task completion results | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-15-task-level-completion-results.png) |
-| 16 | Alex Morgan's account disabled | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-16-alex-account-disabled.png) |
-| 17 | Alex removed from Finance group | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-17-finance-group-after-offboarding.png) |
-| 18 | Microsoft Graph PowerShell leave-date verification | [View screenshot](../screenshots/LAB-019-automated-employee-offboarding/LAB-019-18-graph-powershell-leave-date-verification.png) |
+## 14. Evidence
 
+The following screenshots document the complete configuration, execution and validation of the employee offboarding workflow.
+
+### Workflow creation and configuration
+
+1. **Offboarding template gallery**
+
+   [View Screenshot 01 – Offboarding template gallery](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-01-offboarding-template-gallery.png)
+
+2. **Workflow basics**
+
+   [View Screenshot 02 – Workflow basics](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-02-workflow-basics.png)
+
+3. **Time-based trigger configuration**
+
+   [View Screenshot 03 – Time-based trigger configuration](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-03-time-based-trigger-configuration.png)
+
+4. **Member scope rule**
+
+   [View Screenshot 04 – Member scope rule](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-04-member-scope-rule.png)
+
+5. **Review offboarding tasks**
+
+   [View Screenshot 05 – Review offboarding tasks](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-05-review-offboarding-tasks.png)
+
+6. **Task list review**
+
+   [View Screenshot 06 – Task list review](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-06-task-list-review.png)
+
+7. **Review and create workflow**
+
+   [View Screenshot 07 – Review and create workflow](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-07-review-and-create.png)
+
+### Workflow management
+
+8. **Previous and replacement workflows**
+
+   [View Screenshot 08 – Previous and replacement workflows](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-08-old-and-replacement-workflows-listed.png)
+
+9. **Replacement workflow enabled**
+
+   [View Screenshot 09 – Replacement workflow enabled](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-09-old-workflow-deleted-new-workflow-enabled.png)
+
+### Test preparation and execution
+
+10. **Finance group membership before offboarding**
+
+    [View Screenshot 10 – Finance group before offboarding](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-10-finance-group-before-offboarding.png)
+
+11. **Select Alex Morgan for on-demand execution**
+
+    [View Screenshot 11 – Select Alex Morgan](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-11-select-alex-for-on-demand-run.png)
+
+12. **On-demand user selection**
+
+    [View Screenshot 12 – On-demand user selection](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-12-on-demand-run-user-selection.png)
+
+13. **On-demand workflow tasks**
+
+    [View Screenshot 13 – On-demand workflow tasks](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-13-on-demand-workflow-tasks.png)
+
+### Execution results and validation
+
+14. **Workflow history – successful execution**
+
+    [View Screenshot 14 – Workflow history success summary](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-14-workflow-history-success-summary.png)
+
+15. **Individual task completion results**
+
+    [View Screenshot 15 – Task-level completion results](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-15-task-level-completion-results.png)
+
+16. **Microsoft Graph PowerShell – employee leave date verification**
+
+    [View Screenshot 16 – Graph PowerShell leave date verification](../screenshots/LAB-019--automated-leaver-lifecycle-workflow/LAB-019-16-graph-powershell-leave-date-verification.png)
 ## Conclusion
 
 This lab successfully demonstrated an employee offboarding process using Microsoft Entra ID Governance Lifecycle Workflows.
